@@ -1,4 +1,4 @@
 Welcome to the focheck wiki!
 
-* [English](en/home)
+* [English](focheck)
 * [日本語](ja/home)
