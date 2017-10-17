@@ -5,7 +5,7 @@ You can use the 'Antenna House Formatter GUI' transformation scenario in oXygen 
 Using the transformation scenario requires that you have an FO processor named 'Antenna House Formatter GUI' defined in your oXygen preferences, e.g., using the command line:
 
 ````
-"C:\Program Files\Antenna House\AHFormatterV62\AHFormatter.exe" -d ${fo} -s
+"C:\Program Files\Antenna House\AHFormatterV65\AHFormatter.exe" -d ${fo} -s
 ````
 
 ![oXygen preferences for 'Antenna House Formatter GUI' FO processor](https://raw.githubusercontent.com/AntennaHouse/focheck/master/etc/fo-processor-preferences.png)
